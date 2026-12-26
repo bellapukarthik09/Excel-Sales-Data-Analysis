@@ -2,7 +2,7 @@
 # Excel Sales Data Analysis
 
 ## Project Overview
-This is a beginner-level sales data analysis project developed using Microsoft Excel as part of my Data Analytics learning journey.
+This is a Excel-based sales data analysis project developed using Microsoft Excel as part of my Data Analytics learning journey.
 
 The project focuses on cleaning sales data, performing basic analysis and creating an interactive dashboard to understand sales performance.
 
